@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797884400|10734926';
+const CACHE_VERSION = '1797887080|8449188';
 /** @type {string} */
 const CACHE_PREFIX = 'Роббург-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
