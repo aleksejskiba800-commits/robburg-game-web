@@ -117,6 +117,62 @@ body {
 	min-height: 2.6em;
 }
 
+@media (orientation: portrait) {
+	#status {
+		padding: 24px 0;
+	}
+
+	#robburg-loader {
+		width: 88%;
+		max-width: none;
+		flex: none;
+		border-width: 2.5px;
+		border-radius: 22px;
+		padding: 28px 18px 26px;
+	}
+
+	#robburg-title {
+		font-size: clamp(36px, 11vw, 72px);
+		line-height: 1.15;
+		letter-spacing: 1px;
+		margin-bottom: 8px;
+	}
+
+	#robburg-sub {
+		font-size: clamp(17px, 4.8vw, 32px);
+		margin-bottom: 30px;
+	}
+
+	#robburg-row {
+		align-items: center;
+		gap: 12px;
+		margin-bottom: 14px;
+		line-height: 1.25;
+	}
+
+	#robburg-stage {
+		font-size: clamp(19px, 5.2vw, 34px);
+		min-width: 0;
+		overflow-wrap: break-word;
+	}
+
+	#robburg-pct {
+		font-size: clamp(26px, 7vw, 44px);
+	}
+
+	#robburg-bar {
+		height: clamp(26px, 7vw, 44px);
+		border-radius: 14px;
+		margin-bottom: 26px;
+	}
+
+	#robburg-tip {
+		font-size: clamp(18px, 4.8vw, 32px);
+		line-height: 1.4;
+		min-height: 2.8em;
+	}
+}
+
 #status-progress {
 	display: none;
 }
@@ -165,7 +221,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11189048,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11190616,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
